@@ -22,13 +22,13 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@astrojs/node": "^9.5.2",
+    "@astrojs/node": "^10.0.0",
     "@studiocms/github": "^0.2.0",
     "@studiocms/md": "^0.2.0",
     "@studiocms/html": "^0.2.1",
     "astro": "^5.17.1",
     "mysql2": "^3.16.2",
     "sharp": "^0.34.3",
-    "studiocms": "^0.3.0"
+    "studiocms": "^0.4.4"
   }
 }
