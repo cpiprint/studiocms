@@ -53,7 +53,7 @@
     "@withstudiocms/sdk": "workspace:^",
     "astro": "catalog:astrojs",
     "dotenv": "catalog:",
-    "drizzle-orm": "^0.42.0",
+    "drizzle-orm": "^0.45.2",
     "sharp": "catalog:",
     "studiocms": "workspace:^"
   }
